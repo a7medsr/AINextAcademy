@@ -3933,37 +3933,37 @@ namespace Ovia.Migrations
                         new
                         {
                             Id = 1,
-                            CreationDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4777),
+                            CreationDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5315),
                             IsActive = true,
                             IsDeleted = false,
-                            LastUpdateDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4823),
+                            LastUpdateDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5371),
                             Name = "Admin"
                         },
                         new
                         {
                             Id = 2,
-                            CreationDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4831),
+                            CreationDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5380),
                             IsActive = true,
                             IsDeleted = false,
-                            LastUpdateDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4833),
+                            LastUpdateDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5383),
                             Name = "Inactive"
                         },
                         new
                         {
                             Id = 3,
-                            CreationDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4835),
+                            CreationDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5386),
                             IsActive = true,
                             IsDeleted = false,
-                            LastUpdateDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4844),
+                            LastUpdateDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5402),
                             Name = "Active"
                         },
                         new
                         {
                             Id = 4,
-                            CreationDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4850),
+                            CreationDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5410),
                             IsActive = true,
                             IsDeleted = false,
-                            LastUpdateDate = new DateTime(2025, 9, 29, 13, 14, 58, 775, DateTimeKind.Local).AddTicks(4852),
+                            LastUpdateDate = new DateTime(2025, 10, 27, 13, 32, 32, 265, DateTimeKind.Local).AddTicks(5413),
                             Name = "Instructor"
                         });
                 });
