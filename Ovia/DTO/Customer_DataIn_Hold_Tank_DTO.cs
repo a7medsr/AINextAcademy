@@ -1,4 +1,4 @@
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class Customer_DataIn_Hold_Tank_DTO
     {

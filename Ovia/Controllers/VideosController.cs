@@ -5,12 +5,12 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services;
 using RestSharp;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [ApiController]
     public class VideosController : ControllerBase

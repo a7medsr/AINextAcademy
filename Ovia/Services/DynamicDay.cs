@@ -1,10 +1,10 @@
-using Ovia.DTO;
-using Ovia.Models;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public  class DynamicDay
     {

@@ -1,7 +1,7 @@
-using Ovia.DTO;
+using AINextAcademy.DTO;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class MessageAttachments : Entity
     {

@@ -1,8 +1,8 @@
 //using Microsoft.AspNetCore.Mvc;
 //using Microsoft.EntityFrameworkCore;
-//using Ovia.DTO;
-//using Ovia.Models;
-//using Ovia.Services.
+//using AINextAcademy.DTO;
+//using AINextAcademy.Models;
+//using AINextAcademy.Services.
 //Files;
 //using RestSharp;
 //using System;
@@ -10,7 +10,7 @@
 //using System.Linq;
 //using System.Text;
 
-//namespace Ovia.Services
+//namespace AINextAcademy.Services
 //{
 //    public class Courses
 //    {

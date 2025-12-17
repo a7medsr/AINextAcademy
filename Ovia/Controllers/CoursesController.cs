@@ -10,14 +10,14 @@ using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services;
+using AINextAcademy.Services.StorageFiles;
 using Polly;
 using RestSharp;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     // [Route("api/[controller]")]
     [ApiController]

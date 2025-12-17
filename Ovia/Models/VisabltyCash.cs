@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public  class VisabltyCash:Entity
     {

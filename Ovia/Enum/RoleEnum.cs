@@ -1,4 +1,4 @@
-namespace Ovia.Enum
+namespace AINextAcademy.Enum
 {
     public enum RoleEnum
     {

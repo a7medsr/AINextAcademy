@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public partial class CustomerAccountBalanceSingUp
     {

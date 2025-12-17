@@ -2,16 +2,16 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Security.Claims;
 using System.Threading.Tasks;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [ApiController]
    // [Authorize]

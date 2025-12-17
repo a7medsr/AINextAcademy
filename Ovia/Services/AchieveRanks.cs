@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.Models;
+using AINextAcademy.Models;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class AchieveRanks
     {

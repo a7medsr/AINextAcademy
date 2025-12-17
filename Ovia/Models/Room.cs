@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 using Telegram.Bots.Types;
 using Twilio.TwiML.Voice;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class Room : Entity
     {

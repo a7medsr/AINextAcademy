@@ -2,7 +2,7 @@ using MailKit.Security;
 using Microsoft.Extensions.Options;
 using MimeKit;
 
-namespace Ovia.Services.SendEmails
+namespace AINextAcademy.Services.SendEmails
 {
     public class MailSettings
     {

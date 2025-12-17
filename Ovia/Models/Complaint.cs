@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class Complaint : Entity
     {

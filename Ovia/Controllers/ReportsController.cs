@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Ovia.Models;
+using AINextAcademy.Models;
 using Org.BouncyCastle.Security;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

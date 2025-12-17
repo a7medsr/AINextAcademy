@@ -8,13 +8,13 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
+using AINextAcademy.DTO;
 
-using Ovia.Models;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.Models;
+using AINextAcademy.Services.StorageFiles;
 using Polly;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     //   [Route("api/[controller]")]
     [ApiController]

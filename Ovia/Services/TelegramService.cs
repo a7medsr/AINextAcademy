@@ -2,7 +2,7 @@ using Telegram.Bot;
 using Telegram.Bot.Exceptions;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class TelegramService
     {

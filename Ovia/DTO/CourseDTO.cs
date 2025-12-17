@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class CourseDTO : BasicDataDTO
     {
@@ -70,7 +70,7 @@ namespace Ovia.DTO
 //using System.Collections.Generic;
 //using System.Text;
 
-//namespace Ovia.DTO
+//namespace AINextAcademy.DTO
 //{
 //    public class CourseDTO : BasicDataDTO
 //    {

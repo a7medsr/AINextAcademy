@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class ComplaintReplyDTO
     {

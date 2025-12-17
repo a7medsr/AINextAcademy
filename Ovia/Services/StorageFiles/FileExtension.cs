@@ -1,4 +1,4 @@
-namespace Ovia.Services.StorageFiles
+namespace AINextAcademy.Services.StorageFiles
 {
     public static class FileExtension
     {

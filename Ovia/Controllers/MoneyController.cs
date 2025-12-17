@@ -8,12 +8,12 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
-using Ovia.Services;
+using AINextAcademy.Services;
 using MailChimp.Net.Models;
 using Polly;
-using Ovia.Models;
+using AINextAcademy.Models;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     
     [ApiController]

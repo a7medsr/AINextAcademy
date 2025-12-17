@@ -3,13 +3,13 @@ using MailChimp.Net.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MimeKit.IO.Filters;
-using Ovia.Models;
-using Ovia.Services.SendEmails;
+using AINextAcademy.Models;
+using AINextAcademy.Services.SendEmails;
 using System;
 using System.Linq;
 using System.Threading.Tasks; 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class ProfitToCustomerAccountConverter
     {

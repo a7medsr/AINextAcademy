@@ -1,10 +1,10 @@
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services.SendEmails;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services.SendEmails;
+using AINextAcademy.Services.StorageFiles;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
     { 
     public class Content
     {

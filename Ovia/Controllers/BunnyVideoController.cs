@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
 using Newtonsoft.Json;
 using RestSharp;
 using System.Threading.Tasks;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

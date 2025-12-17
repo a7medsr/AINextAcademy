@@ -4,10 +4,10 @@ using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
-using Ovia.DTO;
+using AINextAcademy.DTO;
 using Newtonsoft.Json;
 
-namespace Ovia.Services.SendWhatsApp360Live
+namespace AINextAcademy.Services.SendWhatsApp360Live
 {
     public class Whats360Client
     {
@@ -67,9 +67,9 @@ namespace Ovia.Services.SendWhatsApp360Live
 
 
 //using Microsoft.AspNetCore.Mvc;
-//using Ovia.DTO;
+//using AINextAcademy.DTO;
 
-//namespace Ovia.Services.SendWhatsApp360Live
+//namespace AINextAcademy.Services.SendWhatsApp360Live
 //{
 //    public class Whats360Client
 //    {

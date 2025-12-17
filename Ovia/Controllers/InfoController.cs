@@ -6,14 +6,14 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services;
-using Ovia.Services.SendEmails;
-using Ovia.Services.StorageFiles;
-using static Ovia.Services.Content;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services;
+using AINextAcademy.Services.SendEmails;
+using AINextAcademy.Services.StorageFiles;
+using static AINextAcademy.Services.Content;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     //[Route("api/[controller]")]
     [ApiController]
@@ -22,7 +22,7 @@ namespace Ovia.Controllers
     {
 
 
-        Ovia.Services.Content BusinessContent = new Ovia.Services.Content(); // Fully qualify Content
+        AINextAcademy.Services.Content BusinessContent = new AINextAcademy.Services.Content(); // Fully qualify Content
 
 
 

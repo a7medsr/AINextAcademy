@@ -1,7 +1,7 @@
 
 
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class CoursesAndInstructorsDTO
     {

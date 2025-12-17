@@ -1,10 +1,10 @@
-using Ovia.DTO;
+using AINextAcademy.DTO;
 using RestSharp;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class Videos
     {

@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services.SendEmails;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services.SendEmails;
 using System.ComponentModel.DataAnnotations;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.Models;
+using AINextAcademy.Models;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

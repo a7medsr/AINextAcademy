@@ -1,11 +1,11 @@
-using Ovia.DTO;
-using Ovia.Models;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 
 
-namespace Ovia.Services.StorageFiles
+namespace AINextAcademy.Services.StorageFiles
 {
     public class Bank
     {

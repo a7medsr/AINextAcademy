@@ -1,11 +1,11 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Ovia.Services.Streaming_live;
+using AINextAcademy.Services.Streaming_live;
 using System;
 using System.Net.Http;
 using System.Threading.Tasks;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

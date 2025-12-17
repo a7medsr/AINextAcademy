@@ -1,8 +1,8 @@
-using Ovia.Models;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public partial class CourseLevel: Entity
     {

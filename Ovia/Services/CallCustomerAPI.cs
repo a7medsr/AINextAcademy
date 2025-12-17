@@ -9,7 +9,7 @@ using System.Net.Http.Headers;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
   public static  class CallCustomerAPI
     {

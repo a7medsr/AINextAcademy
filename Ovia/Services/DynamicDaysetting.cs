@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Linq;
-using Ovia.Models;
-using Ovia.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.DTO;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class DynamicDaysetting
     {

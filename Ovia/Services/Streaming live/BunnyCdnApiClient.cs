@@ -1,4 +1,4 @@
-namespace Ovia.Services.Streaming_live
+namespace AINextAcademy.Services.Streaming_live
 {
     public class BunnyCdnApiClient
     {

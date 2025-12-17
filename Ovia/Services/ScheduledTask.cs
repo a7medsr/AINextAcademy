@@ -1,6 +1,6 @@
 using System;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class ScheduledTask
     {

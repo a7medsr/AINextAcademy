@@ -1,7 +1,7 @@
 using Amazon.Runtime;
 using Amazon.S3;
 
-namespace Ovia.Services.StorageFiles
+namespace AINextAcademy.Services.StorageFiles
 {
     public static class AWS3ConfigurationExtension
     {

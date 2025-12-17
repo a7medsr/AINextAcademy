@@ -1,11 +1,11 @@
-using Ovia.Models;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class ComplaintDetailsDTO
     {

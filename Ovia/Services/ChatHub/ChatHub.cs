@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.SignalR;
 
-namespace Ovia.Services.ChatHub
+namespace AINextAcademy.Services.ChatHub
 {
     public class ChatHub : Hub
     {

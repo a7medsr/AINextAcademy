@@ -1,6 +1,6 @@
-using Ovia.Enum;
+using AINextAcademy.Enum;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class SignupRequestDTO
     {

@@ -4,7 +4,7 @@ using System.IO;
 using System;
 using Newtonsoft.Json;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class MomEntity : DbContext
     {

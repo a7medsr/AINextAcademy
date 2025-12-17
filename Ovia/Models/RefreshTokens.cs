@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
    // [Owned]
     public class RefreshTokens

@@ -1,12 +1,12 @@
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
-using Ovia.Helpers;
-using Ovia.Models;
+using AINextAcademy.Helpers;
+using AINextAcademy.Models;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class JWTService
     {

@@ -1,13 +1,13 @@
 using Microsoft.AspNetCore.Mvc;
-using Ovia.Models;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
-using Ovia.Services;
+using AINextAcademy.Services;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

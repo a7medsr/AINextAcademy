@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Text;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class AboutCoures:Entity
     {

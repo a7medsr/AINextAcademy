@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class CreateTrainningDTO
     {

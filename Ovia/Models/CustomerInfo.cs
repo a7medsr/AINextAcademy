@@ -1,10 +1,10 @@
-using Ovia.Enum;
+using AINextAcademy.Enum;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Data;
 using System.Text.Json.Serialization;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public partial class CustomerInfo : Entity
     {

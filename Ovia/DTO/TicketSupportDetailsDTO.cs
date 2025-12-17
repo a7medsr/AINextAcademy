@@ -1,6 +1,6 @@
-using Ovia.Models;
+using AINextAcademy.Models;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class TicketSupportDetailsDTO
     {

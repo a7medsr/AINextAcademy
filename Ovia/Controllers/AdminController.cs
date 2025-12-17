@@ -1,18 +1,18 @@
 using MailChimp.Net.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
+using AINextAcademy.DTO;
 
-using Ovia.Models;
-using Ovia.Services.SendEmails;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.Models;
+using AINextAcademy.Services.SendEmails;
+using AINextAcademy.Services.StorageFiles;
 using RestSharp;
 using PdfSharp.Pdf;
 using PdfSharp.Drawing;
 using OfficeOpenXml;
 using OfficeOpenXml.Style;
 using System.IO;
-using Ovia.Services;
+using AINextAcademy.Services;
 using OfficeOpenXml.FormulaParsing.Excel.Functions.Math;
 using DocumentFormat.OpenXml.Vml;
 using static Org.BouncyCastle.Asn1.Cmp.Challenge;
@@ -21,7 +21,7 @@ using Twilio.TwiML.Voice;
 using System.Threading.Tasks;
 
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

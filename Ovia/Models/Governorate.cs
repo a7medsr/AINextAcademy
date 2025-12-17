@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public partial class Governorate : Entity
     {

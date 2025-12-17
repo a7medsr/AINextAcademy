@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-namespace Ovia.Helpers
+namespace AINextAcademy.Helpers
 {
     public class AppSettings
     {

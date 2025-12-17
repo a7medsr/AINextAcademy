@@ -5,7 +5,7 @@ using Amazon.S3;
 using System.Net;
 using Amazon;
 
-namespace Ovia.Services.StorageFiles
+namespace AINextAcademy.Services.StorageFiles
 {
 
     public class StorageService : IStorageService

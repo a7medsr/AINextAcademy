@@ -1,6 +1,6 @@
 using MailChimp.Net.Models;
-using Ovia.DTO;
-using Ovia.Models;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
 using PuppeteerSharp;
 using System;
 using System.Collections.Generic;
@@ -9,7 +9,7 @@ using System.Linq;
 using System.Threading.Tasks;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
 
     public class Certificate

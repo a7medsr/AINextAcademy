@@ -1,6 +1,6 @@
 using PdfSharp.Fonts;
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class CustomFontResolver : IFontResolver
     {

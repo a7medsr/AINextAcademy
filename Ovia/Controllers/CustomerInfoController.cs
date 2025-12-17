@@ -1,14 +1,14 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
-using Ovia.Services.SendEmails;
-using Ovia.Services.SendWhatsApp360Live;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
+using AINextAcademy.Services.SendEmails;
+using AINextAcademy.Services.SendWhatsApp360Live;
+using AINextAcademy.Services.StorageFiles;
 using System.Text;
 
-namespace Ovia.Controllers
+namespace AINextAcademy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

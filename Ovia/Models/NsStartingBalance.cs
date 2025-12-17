@@ -1,4 +1,4 @@
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public partial class NsStartingBalance
     {

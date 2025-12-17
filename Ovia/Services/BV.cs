@@ -1,15 +1,15 @@
 using DocumentFormat.OpenXml.Drawing.Charts;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Ovia.DTO;
-using Ovia.Models;
+using AINextAcademy.DTO;
+using AINextAcademy.Models;
 using OfficeOpenXml.FormulaParsing.Excel.Functions.Logical;
 using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
 using System.Linq;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class BV
     {

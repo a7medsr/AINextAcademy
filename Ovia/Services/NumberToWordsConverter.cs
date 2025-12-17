@@ -2,7 +2,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class NumberToWordsConverter
     {

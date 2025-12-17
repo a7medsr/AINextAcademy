@@ -1,4 +1,4 @@
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class PointsDelay : Entity
     {

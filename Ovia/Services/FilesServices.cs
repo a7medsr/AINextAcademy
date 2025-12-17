@@ -7,7 +7,7 @@ using System.Linq;
 using System.Drawing.Imaging;
 
 
-namespace Ovia.Services
+namespace AINextAcademy.Services
 {
     public class FilesServices
     {

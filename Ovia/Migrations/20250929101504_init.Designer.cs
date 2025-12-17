@@ -5,11 +5,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using Ovia.Models;
+using AINextAcademy.Models;
 
 #nullable disable
 
-namespace Ovia.Migrations
+namespace AINextAcademy.Migrations
 {
     [DbContext(typeof(MomEntity))]
     [Migration("20250929101504_init")]
@@ -24,7 +24,7 @@ namespace Ovia.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder, 1L, 1);
 
-            modelBuilder.Entity("Ovia.Models.AboutContent", b =>
+            modelBuilder.Entity("AINextAcademy.Models.AboutContent", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -107,7 +107,7 @@ namespace Ovia.Migrations
                     b.ToTable("AboutContent");
                 });
 
-            modelBuilder.Entity("Ovia.Models.AboutCoures", b =>
+            modelBuilder.Entity("AINextAcademy.Models.AboutCoures", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -157,7 +157,7 @@ namespace Ovia.Migrations
                     b.ToTable("AboutCoures");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Allpathviewsql", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Allpathviewsql", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -210,7 +210,7 @@ namespace Ovia.Migrations
                     b.ToTable("Allpathviewsql");
                 });
 
-            modelBuilder.Entity("Ovia.Models.BalanceActionHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.BalanceActionHistory", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -266,7 +266,7 @@ namespace Ovia.Migrations
                     b.ToTable("BalanceActionHistory");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Category", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Category", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -325,7 +325,7 @@ namespace Ovia.Migrations
                     b.ToTable("Category");
                 });
 
-            modelBuilder.Entity("Ovia.Models.City", b =>
+            modelBuilder.Entity("AINextAcademy.Models.City", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -369,7 +369,7 @@ namespace Ovia.Migrations
                     b.ToTable("City");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Complaint", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Complaint", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -414,7 +414,7 @@ namespace Ovia.Migrations
                     b.ToTable("Complaint");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ComplaintAttachment", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ComplaintAttachment", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -462,7 +462,7 @@ namespace Ovia.Migrations
                     b.ToTable("ComplaintAttachment");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ComplaintReply", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ComplaintReply", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -506,7 +506,7 @@ namespace Ovia.Migrations
                     b.ToTable("ComplaintReply");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ContactUs", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ContactUs", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -557,7 +557,7 @@ namespace Ovia.Migrations
                     b.ToTable("ContactUs");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Content", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Content", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -604,7 +604,7 @@ namespace Ovia.Migrations
                     b.ToTable("Content");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Countries", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Countries", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -629,7 +629,7 @@ namespace Ovia.Migrations
                     b.ToTable("Country");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Course", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Course", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -788,7 +788,7 @@ namespace Ovia.Migrations
                     b.ToTable("Courses");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseComment", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseComment", b =>
                 {
                     b.Property<int>("Id")
                         .HasColumnType("int");
@@ -834,7 +834,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseComment");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseCourseTagMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseCourseTagMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -875,7 +875,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseCourseTagMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseCustomerMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseCustomerMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -933,7 +933,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseCustomerMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseDetails", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1006,7 +1006,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseDetails");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseInstructorMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseInstructorMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1050,7 +1050,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseInstructorMappings");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseLevel", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseLevel", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1092,7 +1092,7 @@ namespace Ovia.Migrations
                     b.ToTable("Level");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CoursePackageMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CoursePackageMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1140,7 +1140,7 @@ namespace Ovia.Migrations
                     b.ToTable("CoursePackageMappings");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseTag", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseTag", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1175,7 +1175,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseTag");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseType", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseType", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1213,7 +1213,7 @@ namespace Ovia.Migrations
                     b.ToTable("CourseType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CoursSectionDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CoursSectionDetails", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1266,7 +1266,7 @@ namespace Ovia.Migrations
                     b.ToTable("CoursSectionDetails");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAccountBalance", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAccountBalance", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1301,7 +1301,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAccountBalances");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAccountBalanceSingUp", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAccountBalanceSingUp", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1335,7 +1335,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAccountBalanceSingUps");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAccountMomentumBonus", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAccountMomentumBonus", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1370,7 +1370,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAccountMomentumBonus");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAnnualRenewal", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAnnualRenewal", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1401,7 +1401,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAnnualRenewal");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAttachments", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAttachments", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1426,7 +1426,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAttachments");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAttribute", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAttribute", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1498,7 +1498,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerAttributes");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerCustomerRoleMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerCustomerRoleMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1537,7 +1537,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerCustomerRoleMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerDiscounts", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerDiscounts", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1565,7 +1565,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerDiscounts");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerInfo", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerInfo", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1690,7 +1690,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerInfo");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerNetwork", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerNetwork", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1741,7 +1741,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerNetwork");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerPackageSelect", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerPackageSelect", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1782,7 +1782,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerPackageSelect");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerRequestsData", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerRequestsData", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1854,7 +1854,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerRequestsData");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerTransaction", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerTransaction", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -1929,7 +1929,7 @@ namespace Ovia.Migrations
                     b.ToTable("CustomerTransaction");
                 });
 
-            modelBuilder.Entity("Ovia.Models.dinamicday", b =>
+            modelBuilder.Entity("AINextAcademy.Models.dinamicday", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -1968,7 +1968,7 @@ namespace Ovia.Migrations
                     b.ToTable("Dinamicday");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DiplomaDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DiplomaDetails", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2006,7 +2006,7 @@ namespace Ovia.Migrations
                     b.ToTable("DiplomaDetails");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DiplomaInstructors", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DiplomaInstructors", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2037,7 +2037,7 @@ namespace Ovia.Migrations
                     b.ToTable("DiplomaInstructors");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Distributors_Summit_Coins", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Distributors_Summit_Coins", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2093,7 +2093,7 @@ namespace Ovia.Migrations
                     b.ToTable("Distributors_Summit_Coins");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DistributorsAddonCoins", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DistributorsAddonCoins", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2147,7 +2147,7 @@ namespace Ovia.Migrations
                     b.ToTable("DistributorsAddonCoins");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DistributorsCommunityPersonal", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DistributorsCommunityPersonal", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2169,7 +2169,7 @@ namespace Ovia.Migrations
                     b.ToTable("DistributorsCommunityPersonal");
                 });
 
-            modelBuilder.Entity("Ovia.Models.EditProfileHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.EditProfileHistory", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2212,7 +2212,7 @@ namespace Ovia.Migrations
                     b.ToTable("EditProfileHistory");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Employe", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Employe", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2274,7 +2274,7 @@ namespace Ovia.Migrations
                     b.ToTable("Employe");
                 });
 
-            modelBuilder.Entity("Ovia.Models.EventGuest", b =>
+            modelBuilder.Entity("AINextAcademy.Models.EventGuest", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2334,7 +2334,7 @@ namespace Ovia.Migrations
                     b.ToTable("EventGuest");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Generation", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Generation", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2357,7 +2357,7 @@ namespace Ovia.Migrations
                     b.ToTable("Generation");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Governorate", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Governorate", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2401,7 +2401,7 @@ namespace Ovia.Migrations
                     b.ToTable("Governorate");
                 });
 
-            modelBuilder.Entity("Ovia.Models.HomePhotos", b =>
+            modelBuilder.Entity("AINextAcademy.Models.HomePhotos", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2451,7 +2451,7 @@ namespace Ovia.Migrations
                     b.ToTable("HomePhotos");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Instructor", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Instructor", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2529,7 +2529,7 @@ namespace Ovia.Migrations
                     b.ToTable("Instructors");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Language", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Language", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2578,7 +2578,7 @@ namespace Ovia.Migrations
                     b.ToTable("Language");
                 });
 
-            modelBuilder.Entity("Ovia.Models.LiveCourseTrainning", b =>
+            modelBuilder.Entity("AINextAcademy.Models.LiveCourseTrainning", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2630,7 +2630,7 @@ namespace Ovia.Migrations
                     b.ToTable("LiveCourseTrainning");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Log", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Log", b =>
                 {
                     b.Property<int?>("Id")
                         .ValueGeneratedOnAdd()
@@ -2681,7 +2681,7 @@ namespace Ovia.Migrations
                     b.ToTable("log");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Mapdiscreptiioncoures", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Mapdiscreptiioncoures", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2718,7 +2718,7 @@ namespace Ovia.Migrations
                     b.ToTable("Mapdiscreptiioncoures");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Media", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Media", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2787,7 +2787,7 @@ namespace Ovia.Migrations
                     b.ToTable("Media");
                 });
 
-            modelBuilder.Entity("Ovia.Models.MetaTags", b =>
+            modelBuilder.Entity("AINextAcademy.Models.MetaTags", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2865,7 +2865,7 @@ namespace Ovia.Migrations
                     b.ToTable("MetaTags");
                 });
 
-            modelBuilder.Entity("Ovia.Models.NsPaymentHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.NsPaymentHistory", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2924,7 +2924,7 @@ namespace Ovia.Migrations
                     b.ToTable("NsPaymentHistory");
                 });
 
-            modelBuilder.Entity("Ovia.Models.NsStartingBalance", b =>
+            modelBuilder.Entity("AINextAcademy.Models.NsStartingBalance", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2955,7 +2955,7 @@ namespace Ovia.Migrations
                     b.ToTable("NsStartingBalances");
                 });
 
-            modelBuilder.Entity("Ovia.Models.OnlineAttendance", b =>
+            modelBuilder.Entity("AINextAcademy.Models.OnlineAttendance", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -2996,7 +2996,7 @@ namespace Ovia.Migrations
                     b.ToTable("OnlineAttendance");
                 });
 
-            modelBuilder.Entity("Ovia.Models.OpenCourseHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.OpenCourseHistory", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3046,7 +3046,7 @@ namespace Ovia.Migrations
                     b.ToTable("OpenCourseHistory");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Package", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Package", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3149,7 +3149,7 @@ namespace Ovia.Migrations
                     b.ToTable("Packages");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PackageImage", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PackageImage", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3179,7 +3179,7 @@ namespace Ovia.Migrations
                     b.ToTable("PackageImages");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PackagesTypes", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PackagesTypes", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3214,7 +3214,7 @@ namespace Ovia.Migrations
                     b.ToTable("PackagesTypes");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PayToken", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PayToken", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3258,7 +3258,7 @@ namespace Ovia.Migrations
                     b.ToTable("PayTokens");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Photo", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Photo", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3287,7 +3287,7 @@ namespace Ovia.Migrations
                     b.ToTable("Photo");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Picture", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Picture", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3333,7 +3333,7 @@ namespace Ovia.Migrations
                     b.ToTable("Picture");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PictureMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PictureMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3376,7 +3376,7 @@ namespace Ovia.Migrations
                     b.ToTable("PictureMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PointEquation", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PointEquation", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3401,7 +3401,7 @@ namespace Ovia.Migrations
                     b.ToTable("pointEquations");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PointProcess", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PointProcess", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3449,7 +3449,7 @@ namespace Ovia.Migrations
                     b.ToTable("PointProcess");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Points", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Points", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3493,7 +3493,7 @@ namespace Ovia.Migrations
                     b.ToTable("Points");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PointsDelay", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PointsDelay", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3552,7 +3552,7 @@ namespace Ovia.Migrations
                     b.ToTable("PointsDelay");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PointValue", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PointValue", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3571,7 +3571,7 @@ namespace Ovia.Migrations
                     b.ToTable("PointValue");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ProcessType", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ProcessType", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3591,7 +3591,7 @@ namespace Ovia.Migrations
                     b.ToTable("ProcessType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Profit", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Profit", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3627,7 +3627,7 @@ namespace Ovia.Migrations
                     b.ToTable("Profit");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Rank", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Rank", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3656,7 +3656,7 @@ namespace Ovia.Migrations
                     b.ToTable("Rank");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RankHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RankHistory", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3683,7 +3683,7 @@ namespace Ovia.Migrations
                     b.ToTable("RankHistory");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RefreshTokens", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RefreshTokens", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3709,7 +3709,7 @@ namespace Ovia.Migrations
                     b.ToTable("RefreshTokens");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestCash", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestCash", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3769,7 +3769,7 @@ namespace Ovia.Migrations
                     b.ToTable("RequestCash");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestsBanks", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestsBanks", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3793,7 +3793,7 @@ namespace Ovia.Migrations
                     b.ToTable("RequestsBanks");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestsCards", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestsCards", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3862,7 +3862,7 @@ namespace Ovia.Migrations
                     b.ToTable("RequestsCards");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestType", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestType", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3897,7 +3897,7 @@ namespace Ovia.Migrations
                     b.ToTable("RequestType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Role", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Role", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -3970,7 +3970,7 @@ namespace Ovia.Migrations
                         });
                 });
 
-            modelBuilder.Entity("Ovia.Models.Subscribe", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Subscribe", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4009,7 +4009,7 @@ namespace Ovia.Migrations
                     b.ToTable("Subscribe");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Tagcoures", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Tagcoures", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4032,7 +4032,7 @@ namespace Ovia.Migrations
                     b.ToTable("Tagcoures");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Talks", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Talks", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4110,7 +4110,7 @@ namespace Ovia.Migrations
                     b.ToTable("Talks");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Talktag", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Talktag", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4145,7 +4145,7 @@ namespace Ovia.Migrations
                     b.ToTable("Talktag");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Teams", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Teams", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4180,7 +4180,7 @@ namespace Ovia.Migrations
                     b.ToTable("Teams");
                 });
 
-            modelBuilder.Entity("Ovia.Models.TicketSupport", b =>
+            modelBuilder.Entity("AINextAcademy.Models.TicketSupport", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4229,7 +4229,7 @@ namespace Ovia.Migrations
                     b.ToTable("TicketSupport");
                 });
 
-            modelBuilder.Entity("Ovia.Models.TicketSupportReply", b =>
+            modelBuilder.Entity("AINextAcademy.Models.TicketSupportReply", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4276,7 +4276,7 @@ namespace Ovia.Migrations
                     b.ToTable("TicketSupportReply");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Trainning", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Trainning", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4318,7 +4318,7 @@ namespace Ovia.Migrations
                     b.ToTable("Trainning");
                 });
 
-            modelBuilder.Entity("Ovia.Models.TrainningMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.TrainningMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4337,7 +4337,7 @@ namespace Ovia.Migrations
                     b.ToTable("TrainningMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.UserImg", b =>
+            modelBuilder.Entity("AINextAcademy.Models.UserImg", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4367,7 +4367,7 @@ namespace Ovia.Migrations
                     b.ToTable("UserImgs");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Video", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Video", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4413,7 +4413,7 @@ namespace Ovia.Migrations
                     b.ToTable("Video");
                 });
 
-            modelBuilder.Entity("Ovia.Models.VideoMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.VideoMapping", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4456,7 +4456,7 @@ namespace Ovia.Migrations
                     b.ToTable("VideoMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.VidioStopAt", b =>
+            modelBuilder.Entity("AINextAcademy.Models.VidioStopAt", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -4506,7 +4506,7 @@ namespace Ovia.Migrations
                     b.ToTable("VidioStopAt");
                 });
 
-            modelBuilder.Entity("Ovia.Models.VisabltyCash", b =>
+            modelBuilder.Entity("AINextAcademy.Models.VisabltyCash", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -4547,15 +4547,15 @@ namespace Ovia.Migrations
                     b.ToTable("VisabltyCash");
                 });
 
-            modelBuilder.Entity("Ovia.Models.AboutCoures", b =>
+            modelBuilder.Entity("AINextAcademy.Models.AboutCoures", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "course")
+                    b.HasOne("AINextAcademy.Models.Course", "course")
                         .WithMany("AboutCoures")
                         .HasForeignKey("CourseId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Mapdiscreptiioncoures", "Mapdiscreptiioncoure")
+                    b.HasOne("AINextAcademy.Models.Mapdiscreptiioncoures", "Mapdiscreptiioncoure")
                         .WithMany()
                         .HasForeignKey("MapdiscreptiioncouresId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4566,13 +4566,13 @@ namespace Ovia.Migrations
                     b.Navigation("course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.BalanceActionHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.BalanceActionHistory", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("BalanceActionHistory")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("BalanceActionHistory")
                         .HasForeignKey("CustomerId");
 
@@ -4581,18 +4581,18 @@ namespace Ovia.Migrations
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.City", b =>
+            modelBuilder.Entity("AINextAcademy.Models.City", b =>
                 {
-                    b.HasOne("Ovia.Models.Governorate", "Governorate")
+                    b.HasOne("AINextAcademy.Models.Governorate", "Governorate")
                         .WithMany()
                         .HasForeignKey("GovernorateId");
 
                     b.Navigation("Governorate");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ComplaintAttachment", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ComplaintAttachment", b =>
                 {
-                    b.HasOne("Ovia.Models.Complaint", "Complaint")
+                    b.HasOne("AINextAcademy.Models.Complaint", "Complaint")
                         .WithMany("Attachments")
                         .HasForeignKey("ComplaintId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4601,15 +4601,15 @@ namespace Ovia.Migrations
                     b.Navigation("Complaint");
                 });
 
-            modelBuilder.Entity("Ovia.Models.ComplaintReply", b =>
+            modelBuilder.Entity("AINextAcademy.Models.ComplaintReply", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "CustomerAttribute")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "CustomerAttribute")
                         .WithMany()
                         .HasForeignKey("AdminId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Complaint", "Complaint")
+                    b.HasOne("AINextAcademy.Models.Complaint", "Complaint")
                         .WithMany("Replies")
                         .HasForeignKey("ComplaintId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4620,21 +4620,21 @@ namespace Ovia.Migrations
                     b.Navigation("CustomerAttribute");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Course", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Course", b =>
                 {
-                    b.HasOne("Ovia.Models.Category", "Category")
+                    b.HasOne("AINextAcademy.Models.Category", "Category")
                         .WithMany("Course")
                         .HasForeignKey("CategoryId");
 
-                    b.HasOne("Ovia.Models.CourseType", "CourseType")
+                    b.HasOne("AINextAcademy.Models.CourseType", "CourseType")
                         .WithMany("Course")
                         .HasForeignKey("CourseTypeId");
 
-                    b.HasOne("Ovia.Models.Language", "Language")
+                    b.HasOne("AINextAcademy.Models.Language", "Language")
                         .WithMany("Course")
                         .HasForeignKey("LanguageId");
 
-                    b.HasOne("Ovia.Models.CourseLevel", "Level")
+                    b.HasOne("AINextAcademy.Models.CourseLevel", "Level")
                         .WithMany("Course")
                         .HasForeignKey("LevelId");
 
@@ -4647,13 +4647,13 @@ namespace Ovia.Migrations
                     b.Navigation("Level");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseComment", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseComment", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("CourseComment")
                         .HasForeignKey("CustomerId");
 
-                    b.HasOne("Ovia.Models.CourseCustomerMapping", "CourseCustomerMapping")
+                    b.HasOne("AINextAcademy.Models.CourseCustomerMapping", "CourseCustomerMapping")
                         .WithMany("CourseComment")
                         .HasForeignKey("Id")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4664,13 +4664,13 @@ namespace Ovia.Migrations
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseCourseTagMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseCourseTagMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("CourseCourseTagMappings")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.CourseTag", "CourseTag")
+                    b.HasOne("AINextAcademy.Models.CourseTag", "CourseTag")
                         .WithMany("CourseCourseTagMapping")
                         .HasForeignKey("CourseTagId");
 
@@ -4679,17 +4679,17 @@ namespace Ovia.Migrations
                     b.Navigation("CourseTag");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseCustomerMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseCustomerMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("CourseCustomerMapping")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("CourseCustomerMapping")
                         .HasForeignKey("CustomerId");
 
-                    b.HasOne("Ovia.Models.CustomerPackageSelect", "Package")
+                    b.HasOne("AINextAcademy.Models.CustomerPackageSelect", "Package")
                         .WithMany("CourseCustomerMapping")
                         .HasForeignKey("PackageSelectId");
 
@@ -4700,22 +4700,22 @@ namespace Ovia.Migrations
                     b.Navigation("Package");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseDetails", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("CourseDetails")
                         .HasForeignKey("CourseId");
 
                     b.Navigation("Course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseInstructorMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseInstructorMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("CourseInstructorMapping")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.Instructor", "Instructor")
+                    b.HasOne("AINextAcademy.Models.Instructor", "Instructor")
                         .WithMany("CourseInstructorMapping")
                         .HasForeignKey("InstructorId");
 
@@ -4724,13 +4724,13 @@ namespace Ovia.Migrations
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CoursePackageMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CoursePackageMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("CoursePackageMapping")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.Package", "Package")
+                    b.HasOne("AINextAcademy.Models.Package", "Package")
                         .WithMany("CoursePackageMappings")
                         .HasForeignKey("PackageId");
 
@@ -4739,19 +4739,19 @@ namespace Ovia.Migrations
                     b.Navigation("Package");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAttribute", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAttribute", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerInfo", "CustomerInfo")
+                    b.HasOne("AINextAcademy.Models.CustomerInfo", "CustomerInfo")
                         .WithMany("CustomerAttributes")
                         .HasForeignKey("CustomerInfoId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Rank", "Rank")
+                    b.HasOne("AINextAcademy.Models.Rank", "Rank")
                         .WithMany("Customers")
                         .HasForeignKey("RankId");
 
-                    b.OwnsOne("System.Collections.Generic.List<Ovia.Models.RefreshTokens>", "RefreshTokens", b1 =>
+                    b.OwnsOne("System.Collections.Generic.List<AINextAcademy.Models.RefreshTokens>", "RefreshTokens", b1 =>
                         {
                             b1.Property<int>("CustomerAttributeId")
                                 .HasColumnType("int");
@@ -4774,24 +4774,24 @@ namespace Ovia.Migrations
                     b.Navigation("RefreshTokens");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerCustomerRoleMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerCustomerRoleMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("CustomerCustomerRoleMapping")
                         .HasForeignKey("CustomerId");
 
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerInfo", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerInfo", b =>
                 {
-                    b.HasOne("Ovia.Models.Countries", "Country")
+                    b.HasOne("AINextAcademy.Models.Countries", "Country")
                         .WithMany()
                         .HasForeignKey("CountryId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Role", "Role")
+                    b.HasOne("AINextAcademy.Models.Role", "Role")
                         .WithMany("CustomerInfo")
                         .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4802,15 +4802,15 @@ namespace Ovia.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerNetwork", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerNetwork", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Child")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Child")
                         .WithMany("CustomerNetworkChild")
                         .HasForeignKey("ChildId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Parent")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Parent")
                         .WithMany("CustomerNetworkParent")
                         .HasForeignKey("ParentId")
                         .OnDelete(DeleteBehavior.Restrict);
@@ -4820,26 +4820,26 @@ namespace Ovia.Migrations
                     b.Navigation("Parent");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerRequestsData", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerRequestsData", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerInfo", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerInfo", "Customer")
                         .WithMany()
                         .HasForeignKey("CustomerId");
 
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerTransaction", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerTransaction", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany()
                         .HasForeignKey("CustomerId");
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "CustomerNavigation")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "CustomerNavigation")
                         .WithMany()
                         .HasForeignKey("CustomerNavigationId");
 
-                    b.HasOne("Ovia.Models.CustomerPackageSelect", "PackageSelect")
+                    b.HasOne("AINextAcademy.Models.CustomerPackageSelect", "PackageSelect")
                         .WithMany("CustomersTransactions")
                         .HasForeignKey("PackageSelectId");
 
@@ -4850,15 +4850,15 @@ namespace Ovia.Migrations
                     b.Navigation("PackageSelect");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DiplomaInstructors", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DiplomaInstructors", b =>
                 {
-                    b.HasOne("Ovia.Models.DiplomaDetails", "DiplomaDetails")
+                    b.HasOne("AINextAcademy.Models.DiplomaDetails", "DiplomaDetails")
                         .WithMany("DiplomaInstructors")
                         .HasForeignKey("DiplomaDetailsId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Instructor", "Instructor")
+                    b.HasOne("AINextAcademy.Models.Instructor", "Instructor")
                         .WithMany("DiplomaInstructors")
                         .HasForeignKey("InstructorId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4869,42 +4869,42 @@ namespace Ovia.Migrations
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Employe", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Employe", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerInfo", "CustomerInfo")
+                    b.HasOne("AINextAcademy.Models.CustomerInfo", "CustomerInfo")
                         .WithMany("Employes")
                         .HasForeignKey("CustomerInfoId");
 
                     b.Navigation("CustomerInfo");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Governorate", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Governorate", b =>
                 {
-                    b.HasOne("Ovia.Models.Countries", "Country")
+                    b.HasOne("AINextAcademy.Models.Countries", "Country")
                         .WithMany()
                         .HasForeignKey("Countries_ID");
 
                     b.Navigation("Country");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Instructor", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Instructor", b =>
                 {
-                    b.HasOne("Ovia.Models.CourseType", "CourseType")
+                    b.HasOne("AINextAcademy.Models.CourseType", "CourseType")
                         .WithMany("Instructor")
                         .HasForeignKey("CourseTypeId");
 
                     b.Navigation("CourseType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.LiveCourseTrainning", b =>
+            modelBuilder.Entity("AINextAcademy.Models.LiveCourseTrainning", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany()
                         .HasForeignKey("CourseId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Instructor", "Instructor")
+                    b.HasOne("AINextAcademy.Models.Instructor", "Instructor")
                         .WithMany()
                         .HasForeignKey("InstructorId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4915,24 +4915,24 @@ namespace Ovia.Migrations
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Log", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Log", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("Log")
                         .HasForeignKey("CustomerId");
 
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.OnlineAttendance", b =>
+            modelBuilder.Entity("AINextAcademy.Models.OnlineAttendance", b =>
                 {
-                    b.HasOne("Ovia.Models.CourseDetails", "CourseDetails")
+                    b.HasOne("AINextAcademy.Models.CourseDetails", "CourseDetails")
                         .WithMany("OnlineAttendance")
                         .HasForeignKey("CourseDetailsId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("OnlineAttendance")
                         .HasForeignKey("CustomerId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4943,13 +4943,13 @@ namespace Ovia.Migrations
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.OpenCourseHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.OpenCourseHistory", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("OpenCourseHistory")
                         .HasForeignKey("CourseId");
 
-                    b.HasOne("Ovia.Models.Instructor", "Instructor")
+                    b.HasOne("AINextAcademy.Models.Instructor", "Instructor")
                         .WithMany("OpenCourseHistory")
                         .HasForeignKey("InstructorId");
 
@@ -4958,9 +4958,9 @@ namespace Ovia.Migrations
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Package", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Package", b =>
                 {
-                    b.HasOne("Ovia.Models.PackagesTypes", "PackageType")
+                    b.HasOne("AINextAcademy.Models.PackagesTypes", "PackageType")
                         .WithMany("Packages")
                         .HasForeignKey("PackageTypeId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4969,9 +4969,9 @@ namespace Ovia.Migrations
                     b.Navigation("PackageType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PackageImage", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PackageImage", b =>
                 {
-                    b.HasOne("Ovia.Models.Package", "Package")
+                    b.HasOne("AINextAcademy.Models.Package", "Package")
                         .WithMany()
                         .HasForeignKey("PackageId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4980,9 +4980,9 @@ namespace Ovia.Migrations
                     b.Navigation("Package");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Photo", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Photo", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "CustomerAttribute")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "CustomerAttribute")
                         .WithMany()
                         .HasForeignKey("CustomerId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -4991,36 +4991,36 @@ namespace Ovia.Migrations
                     b.Navigation("CustomerAttribute");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PictureMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PictureMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Picture", "Picture")
+                    b.HasOne("AINextAcademy.Models.Picture", "Picture")
                         .WithMany("PictureMapping")
                         .HasForeignKey("PictureId");
 
                     b.Navigation("Picture");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PointProcess", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PointProcess", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "Course")
+                    b.HasOne("AINextAcademy.Models.Course", "Course")
                         .WithMany("PointProcess")
                         .HasForeignKey("CourseId");
 
                     b.Navigation("Course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Profit", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Profit", b =>
                 {
-                    b.HasOne("Ovia.Models.PointProcess", "PointProcess")
+                    b.HasOne("AINextAcademy.Models.PointProcess", "PointProcess")
                         .WithMany()
                         .HasForeignKey("PointProcessId");
 
                     b.Navigation("PointProcess");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RankHistory", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RankHistory", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "CustomerAttribute")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "CustomerAttribute")
                         .WithMany()
                         .HasForeignKey("DistributerId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -5029,22 +5029,22 @@ namespace Ovia.Migrations
                     b.Navigation("CustomerAttribute");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestCash", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestCash", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "Customer")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "Customer")
                         .WithMany("RequestCash")
                         .HasForeignKey("CustomerId");
 
                     b.Navigation("Customer");
                 });
 
-            modelBuilder.Entity("Ovia.Models.RequestsCards", b =>
+            modelBuilder.Entity("AINextAcademy.Models.RequestsCards", b =>
                 {
-                    b.HasOne("Ovia.Models.RequestsBanks", "Bank")
+                    b.HasOne("AINextAcademy.Models.RequestsBanks", "Bank")
                         .WithMany()
                         .HasForeignKey("BankId");
 
-                    b.HasOne("Ovia.Models.RequestType", "RequestType")
+                    b.HasOne("AINextAcademy.Models.RequestType", "RequestType")
                         .WithMany()
                         .HasForeignKey("RequestTypeId");
 
@@ -5053,15 +5053,15 @@ namespace Ovia.Migrations
                     b.Navigation("RequestType");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Tagcoures", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Tagcoures", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "coures")
+                    b.HasOne("AINextAcademy.Models.Course", "coures")
                         .WithMany()
                         .HasForeignKey("couresId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.CourseTag", "couresTag")
+                    b.HasOne("AINextAcademy.Models.CourseTag", "couresTag")
                         .WithMany()
                         .HasForeignKey("couresTagId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -5072,15 +5072,15 @@ namespace Ovia.Migrations
                     b.Navigation("couresTag");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Talks", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Talks", b =>
                 {
-                    b.HasOne("Ovia.Models.Category", "Category")
+                    b.HasOne("AINextAcademy.Models.Category", "Category")
                         .WithMany()
                         .HasForeignKey("CategoryId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.Instructor", "Instructor")
+                    b.HasOne("AINextAcademy.Models.Instructor", "Instructor")
                         .WithMany("Talks")
                         .HasForeignKey("InstructorId");
 
@@ -5089,15 +5089,15 @@ namespace Ovia.Migrations
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.TicketSupportReply", b =>
+            modelBuilder.Entity("AINextAcademy.Models.TicketSupportReply", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerAttribute", "CustomerAttribute")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "CustomerAttribute")
                         .WithMany()
                         .HasForeignKey("AdminId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.TicketSupport", "Ticket")
+                    b.HasOne("AINextAcademy.Models.TicketSupport", "Ticket")
                         .WithMany("Replies")
                         .HasForeignKey("TicketId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -5108,9 +5108,9 @@ namespace Ovia.Migrations
                     b.Navigation("Ticket");
                 });
 
-            modelBuilder.Entity("Ovia.Models.UserImg", b =>
+            modelBuilder.Entity("AINextAcademy.Models.UserImg", b =>
                 {
-                    b.HasOne("Ovia.Models.CustomerInfo", "CustomerInfo")
+                    b.HasOne("AINextAcademy.Models.CustomerInfo", "CustomerInfo")
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -5119,30 +5119,30 @@ namespace Ovia.Migrations
                     b.Navigation("CustomerInfo");
                 });
 
-            modelBuilder.Entity("Ovia.Models.VideoMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.VideoMapping", b =>
                 {
-                    b.HasOne("Ovia.Models.Video", "Video")
+                    b.HasOne("AINextAcademy.Models.Video", "Video")
                         .WithMany("VideoMapping")
                         .HasForeignKey("VideoId");
 
                     b.Navigation("Video");
                 });
 
-            modelBuilder.Entity("Ovia.Models.VidioStopAt", b =>
+            modelBuilder.Entity("AINextAcademy.Models.VidioStopAt", b =>
                 {
-                    b.HasOne("Ovia.Models.Course", "coures")
+                    b.HasOne("AINextAcademy.Models.Course", "coures")
                         .WithMany()
                         .HasForeignKey("couresId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.CourseDetails", "couresdetails")
+                    b.HasOne("AINextAcademy.Models.CourseDetails", "couresdetails")
                         .WithMany()
                         .HasForeignKey("couresdetailsId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Ovia.Models.CustomerAttribute", "user")
+                    b.HasOne("AINextAcademy.Models.CustomerAttribute", "user")
                         .WithMany()
                         .HasForeignKey("userId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -5155,19 +5155,19 @@ namespace Ovia.Migrations
                     b.Navigation("user");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Category", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Category", b =>
                 {
                     b.Navigation("Course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Complaint", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Complaint", b =>
                 {
                     b.Navigation("Attachments");
 
                     b.Navigation("Replies");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Course", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Course", b =>
                 {
                     b.Navigation("AboutCoures");
 
@@ -5188,34 +5188,34 @@ namespace Ovia.Migrations
                     b.Navigation("PointProcess");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseCustomerMapping", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseCustomerMapping", b =>
                 {
                     b.Navigation("CourseComment");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseDetails", b =>
                 {
                     b.Navigation("OnlineAttendance");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseLevel", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseLevel", b =>
                 {
                     b.Navigation("Course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseTag", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseTag", b =>
                 {
                     b.Navigation("CourseCourseTagMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CourseType", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CourseType", b =>
                 {
                     b.Navigation("Course");
 
                     b.Navigation("Instructor");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerAttribute", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerAttribute", b =>
                 {
                     b.Navigation("BalanceActionHistory");
 
@@ -5236,26 +5236,26 @@ namespace Ovia.Migrations
                     b.Navigation("RequestCash");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerInfo", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerInfo", b =>
                 {
                     b.Navigation("CustomerAttributes");
 
                     b.Navigation("Employes");
                 });
 
-            modelBuilder.Entity("Ovia.Models.CustomerPackageSelect", b =>
+            modelBuilder.Entity("AINextAcademy.Models.CustomerPackageSelect", b =>
                 {
                     b.Navigation("CourseCustomerMapping");
 
                     b.Navigation("CustomersTransactions");
                 });
 
-            modelBuilder.Entity("Ovia.Models.DiplomaDetails", b =>
+            modelBuilder.Entity("AINextAcademy.Models.DiplomaDetails", b =>
                 {
                     b.Navigation("DiplomaInstructors");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Instructor", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Instructor", b =>
                 {
                     b.Navigation("CourseInstructorMapping");
 
@@ -5266,42 +5266,42 @@ namespace Ovia.Migrations
                     b.Navigation("Talks");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Language", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Language", b =>
                 {
                     b.Navigation("Course");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Package", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Package", b =>
                 {
                     b.Navigation("CoursePackageMappings");
                 });
 
-            modelBuilder.Entity("Ovia.Models.PackagesTypes", b =>
+            modelBuilder.Entity("AINextAcademy.Models.PackagesTypes", b =>
                 {
                     b.Navigation("Packages");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Picture", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Picture", b =>
                 {
                     b.Navigation("PictureMapping");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Rank", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Rank", b =>
                 {
                     b.Navigation("Customers");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Role", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Role", b =>
                 {
                     b.Navigation("CustomerInfo");
                 });
 
-            modelBuilder.Entity("Ovia.Models.TicketSupport", b =>
+            modelBuilder.Entity("AINextAcademy.Models.TicketSupport", b =>
                 {
                     b.Navigation("Replies");
                 });
 
-            modelBuilder.Entity("Ovia.Models.Video", b =>
+            modelBuilder.Entity("AINextAcademy.Models.Video", b =>
                 {
                     b.Navigation("VideoMapping");
                 });

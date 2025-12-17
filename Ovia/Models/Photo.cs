@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Text.Json.Serialization;
 
-namespace Ovia.Models
+namespace AINextAcademy.Models
 {
     public class Photo
     {

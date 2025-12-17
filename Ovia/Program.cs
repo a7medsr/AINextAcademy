@@ -1,24 +1,24 @@
 using Microsoft.EntityFrameworkCore;
-using Ovia.Helpers;
-using Ovia.Models;
-using Ovia.Services;
-using Ovia.Services.SendEmails;
-using Ovia.Services.StorageFiles;
+using AINextAcademy.Helpers;
+using AINextAcademy.Models;
+using AINextAcademy.Services;
+using AINextAcademy.Services.SendEmails;
+using AINextAcademy.Services.StorageFiles;
 using System.Text;
 using Telegram.Bot;
 using Microsoft.AspNetCore.Authentication.JwtBearer; 
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
 using Hangfire;
-using Ovia.Services.SendWhatsApp360Live;
+using AINextAcademy.Services.SendWhatsApp360Live;
 using Microsoft.AspNetCore.Http.Features;
 using System.Text.Json.Serialization;
-using Ovia.Services.ChatHub;
+using AINextAcademy.Services.ChatHub;
 using PdfSharp.Fonts;
 using PdfSharp.Charting;
 using Microsoft.Extensions.FileProviders;
 using Newtonsoft.Json;
-using Ovia.Models;
+using AINextAcademy.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -57,7 +57,7 @@ builder.Services.AddTransient<FilesServices>();
 
 builder.Services.AddSwaggerGen(c =>
 {
-    c.SwaggerDoc("v1", new OpenApiInfo { Title = "Ovia", Version = "v1" });
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "AINextAcademy", Version = "v1" });
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Description = "JWT Authorization header using the Bearer scheme",

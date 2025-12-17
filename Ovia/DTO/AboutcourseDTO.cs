@@ -1,9 +1,9 @@
-using Ovia.Models;
+using AINextAcademy.Models;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ovia.DTO
+namespace AINextAcademy.DTO
 {
     public class AboutcourseDTO
     {
